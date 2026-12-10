@@ -1,0 +1,94 @@
+/* Home page only: sidebar-plus-content academic layout (light, serif body, maroon accent).
+   The rest of the site keeps using style.css, so nothing here touches those pages. */
+:root {
+  --accent: #8a2638;
+  --accent-dark: #6c1c2b;
+  --text: #222426;
+  --muted: #5d636b;
+  --nav: #4a4f56;
+  --card: #f7f4f4;
+  --bg: #ffffff;
+  --sans: "Helvetica Neue", Helvetica, Arial, "Segoe UI", sans-serif;
+  --serif: "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 18px/1.75 var(--serif);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--accent-dark); text-decoration: underline; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+
+.skip {
+  position: absolute; left: -999px; top: 8px; background: var(--text); color: #fff;
+  padding: 8px 12px; border-radius: 4px; z-index: 10; font-family: var(--sans);
+}
+.skip:focus { left: 8px; color: #fff; text-decoration: none; }
+
+.page { max-width: 1160px; margin: 0 auto; padding: 0 28px; }
+
+/* ---------- header ---------- */
+.site-header {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 10px 32px; padding: 26px 0 18px; border-bottom: 2px solid var(--accent);
+  font-family: var(--sans);
+}
+.site-name { font-weight: 700; font-size: 24px; line-height: 1.2; letter-spacing: -.3px; color: var(--text); }
+.site-name:hover { color: var(--text); text-decoration: none; }
+.site-nav { display: flex; flex-wrap: wrap; gap: 4px 28px; font-size: 18px; }
+.site-nav a { color: var(--nav); padding: 2px 0; border-bottom: 2px solid transparent; }
+.site-nav a:hover { color: var(--accent); text-decoration: none; }
+.site-nav a[aria-current] { color: var(--accent); border-bottom-color: var(--accent); }
+
+/* ---------- two-column layout ---------- */
+.layout { display: grid; grid-template-columns: minmax(250px, 30%) 1fr; gap: 56px; padding: 56px 0 24px; align-items: start; }
+
+.sidebar { background: var(--card); border-top: 4px solid var(--accent); padding: 36px 36px 34px; }
+.portrait { display: block; width: 100%; height: auto; margin: 0 0 28px; }
+.sidebar h1 { margin: 0 0 22px; font: 400 clamp(32px, 3.4vw, 42px)/1.1 var(--serif); letter-spacing: -.5px; }
+.sidebar .role { margin: 0 0 18px; line-height: 1.6; }
+.sidebar .role strong { display: block; font-size: 20px; font-weight: 700; }
+.sidebar .meta { margin: 0 0 14px; line-height: 1.6; overflow-wrap: anywhere; }
+.sidebar .links { margin: 0; display: flex; flex-direction: column; gap: 2px; }
+
+/* ---------- main column ---------- */
+.content section { margin: 0 0 52px; }
+.content section:last-child { margin-bottom: 0; }
+h2 { margin: 0 0 18px; font: 400 clamp(28px, 3vw, 36px)/1.2 var(--serif); color: var(--accent); letter-spacing: -.4px; }
+p { margin: 0 0 16px; }
+.lead-in { color: var(--muted); margin-top: -6px; }
+
+ul.plain { list-style: none; margin: 0; padding: 0; }
+ul.plain > li { margin: 0 0 22px; }
+ul.plain > li:last-child { margin-bottom: 0; }
+.item-title { display: block; font-weight: 700; }
+.sub { color: var(--muted); }
+
+.dated > li { display: grid; grid-template-columns: 140px 1fr; gap: 2px 20px; margin-bottom: 18px; }
+.dated .when { color: var(--muted); font-family: var(--sans); font-size: 15px; padding-top: 4px; letter-spacing: .2px; }
+
+footer { margin-top: 36px; border-top: 1px solid #e6e1e1; padding: 22px 0 40px; color: var(--muted); font: 14px var(--sans); }
+
+@media (max-width: 860px) {
+  .layout { grid-template-columns: 1fr; gap: 36px; padding-top: 36px; }
+  .sidebar { padding: 28px 24px; }
+  .portrait { max-width: 320px; }
+}
+@media (max-width: 560px) {
+  body { font-size: 17px; }
+  .page { padding: 0 20px; }
+  .site-header { padding-top: 20px; }
+  .site-name { font-size: 22px; }
+  .site-nav { font-size: 16px; gap: 2px 18px; }
+  .dated > li { grid-template-columns: 1fr; gap: 0; }
+}
+
+@media print {
+  .site-nav, .skip { display: none; }
+  .layout { grid-template-columns: 220px 1fr; gap: 28px; }
+  body { font-size: 11pt; }
+}
