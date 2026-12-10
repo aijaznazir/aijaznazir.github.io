@@ -2,115 +2,117 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Aijaz Nazir — Teaching and publications. PhD Student in Mathematics at the University of Houston.">
-  <title>Teaching & Publications | Aijaz Nazir</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Publications, talks, and teaching of Aijaz Nazir, PhD candidate in Mathematics at the University of Houston.">
+  <title>Publications &amp; Teaching | Aijaz Nazir</title>
+  <link rel="stylesheet" href="home.css">
 </head>
-<body>
-  <canvas id="mathCanvas" aria-hidden="true"></canvas>
-  <div class="noise"></div>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav">
-    <a class="brand" href="index.html#top"><span>AN</span><b>Aijaz Nazir</b></a>
-    <nav>
-      <a href="index.html#research">Research</a>
-      <a href="index.html#projects">Projects</a>
-      <a href="index.html#notes">Notes</a>
-      <a href="explainers/">Explainers</a>
-      <a href="publications-and-teaching.html#publications">Publications</a>
-      <a href="publications-and-teaching.html#teaching">Teaching</a>
-      <a href="index.html#about">About</a>
-      <a class="nav-cta" href="contact.html">Contact</a>
-    </nav>
-    <button class="menu" aria-label="Open menu">☰</button>
-  </header>
+  <div class="page">
+    <header class="site-header">
+      <a class="site-name" href="index.html">Aijaz Nazir</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">About</a>
+        <a href="index.html#research">Research</a>
+        <a href="publications-and-teaching.html" aria-current="page">Publications &amp; Teaching</a>
+        <a href="explainers/">Explainers</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
 
-  <main id="top">
-    <section class="hero" style="padding-bottom: 2rem;">
-      <div class="hero-copy">
-        <div class="eyebrow"><i></i> Teaching &amp; Publications</div>
-        <h1>Coursework taught,<br><span>&</span> research published.</h1>
-        <p class="lead">Course materials I've developed as an instructor, and papers from my research on structure-preserving machine learning for PDEs and epidemiological modeling.</p>
-      </div>
-    </section>
+    <main id="main" class="content single">
+      <h1 class="page-title">Publications &amp; Teaching</h1>
 
-    <section id="publications" class="section">
-      <div class="section-head">
-        <div><span class="label">01 / PUBLICATIONS</span><h2>Papers &amp;<br>preprints.</h2></div>
-        <p>Peer-reviewed and submitted work in scientific machine learning and computational epidemiology.</p>
-      </div>
-      <div class="project-list">
-        <a class="project" href="https://doi.org/10.3390/math14142627" target="_blank" rel="noopener noreferrer">
-          <div class="project-index">01</div>
-          <div>
-            <h3>Subgrid-Scale Parameterization in Burgers' Equation Using Structure-Preserving Neural Networks and Entropy Variables</h3>
-            <p>A. Nazir, I. Timofeyev — <em>Mathematics</em> (MDPI), 2026</p>
-          </div>
-        </a>
-        <div class="project" style="cursor: default;">
-          <div class="project-index">02</div>
-          <div>
-            <h3>A New Age-Structured COVID-19 Modeling, Analysis and Prediction with Behavioral Adaptation and Environmental Transmission Using Physics-Informed Neural Networks</h3>
-            <p> M. A. Kadir, M. N. Raihen, A. Nazir  — Under review</p>
-          </div>
-        </div>
-      </div>
-    </section>
+      <section id="publications">
+        <h2>Publications</h2>
 
-    <section id="teaching" class="section">
-      <div class="section-head">
-        <div><span class="label">02 / TEACHING</span><h2>Instructor of<br>record.</h2></div>
-        <p>Course design, lecture materials, and computational instruction.</p>
-      </div>
-      <div class="notes-grid">
-        <article>
-          <span>MATH 2131 · 2026</span>
-          <h3>Linear Algebra with MATLAB</h3>
-          <p>Instructor of record for all of 2026. A first course in linear algebra — vector spaces, matrix decompositions, eigenvalues — taught alongside hands-on MATLAB computation. Developed a full 14-week course outline, Beamer lecture slides, the Canvas course page, and MATLAB setup/download instructions for students.</p>
-        </article>
-      </div>
-    </section>
+        <h3 class="group">Journal articles</h3>
+        <ol class="entries" start="1">
+          <li>
+            <span class="entry-title">Subgrid-Scale Parameterization in Burgers' Equation Using Structure-Preserving Neural Networks and Entropy Variables</span><br>
+            <span class="by">A. Nazir and I. Timofeyev</span><br>
+            <span class="where"><em>Mathematics</em>, vol. 14, no. 14, p. 2627, 2026</span>
+            <span class="links"><a href="https://doi.org/10.3390/math14142627" target="_blank" rel="noopener">DOI</a></span>
+          </li>
+        </ol>
 
-    <section id="teaching-assistant" class="section">
-      <div class="section-head">
-        <div><span class="label">02B / TEACHING ASSISTANT</span><h2>Tutoring, grading<br>& recitation.</h2></div>
-        <p>Support roles across data science, calculus, and an intensive summer math program.</p>
-      </div>
-      <div class="notes-grid">
-        <article>
-          <span>Computational Statistics (Grad) · Fall 2026</span>
-          <h3>Computational Statistics</h3>
-          <p>Teaching assistant for this graduate-level course on computational approaches to statistical inference — simulation, resampling, and numerical methods for statistical estimation.</p>
-        </article>
-        <article>
-          <span>MATH 4322 · Fall 2023 – Fall 2025</span>
-          <h3>Introduction to Data Science and Machine Learning</h3>
-          <p>Tutor/Grader across four semesters (Fall 2023, Spring 2024, Fall 2024, Fall 2025). An undergraduate introduction to statistical learning — regression, classification, and core ML algorithms — applied to real datasets.</p>
-        </article>
-        <article>
-          <span>MATH 2415 · Spring 2023</span>
-          <h3>Advanced Calculus III</h3>
-          <p>Recitation instructor. Multivariable and vector calculus: partial derivatives, multiple integrals, and the theorems of Green, Stokes, and Gauss.</p>
-        </article>
-        <article>
-          <span>MATH 2413 · Fall 2022</span>
-          <h3>Calculus I</h3>
-          <p>Recitation instructor. Single-variable differential and integral calculus for first-year students.</p>
-        </article>
-        <article>
-          <span>MTTS · May – Jul 2022</span>
-          <h3>Mathematics Training and Talent Search Programme</h3>
-          <p>Grader for this intensive summer programme in India, aimed at strengthening the mathematical foundations of promising undergraduate and graduate students.</p>
-        </article>
-      </div>
-    </section>
-  </main>
+        <h3 class="group">Preprints</h3>
+        <ol class="entries" start="2">
+          <li>
+            <span class="entry-title">Learning Nonlinear Transient Dynamics in Fluid Flow Networks with the Neural Basis Method</span><br>
+            <span class="by">A. Nazir, Y. Wang, S. K. Rasel, and M. Wang</span><br>
+            <span class="where">Preprint, 2026</span>
+            <span class="links"><a href="https://arxiv.org/abs/2611.14534" target="_blank" rel="noopener">arXiv:2611.14534</a></span>
+          </li>
+        </ol>
 
-  <footer><span>© 2026 Aijaz Nazir</span><span>Mathematics · Computing · Learning</span></footer>
-  <script src="script.js"></script>
+        <h3 class="group">In preparation</h3>
+        <ol class="entries" start="3">
+          <li>
+            <span class="entry-title">Application of Structure-Preserving Neural Networks for Estimating Subgrid Fluxes in Hyperbolic Conservation Laws</span><br>
+            <span class="by">A. Nazir and I. Timofeyev</span>
+          </li>
+          <li>
+            <span class="entry-title">A Velocity-Only Partition-of-Unity Neural Basis Method for Incompressible Flow</span><br>
+            <span class="by">S. K. Rasel, Y. Wang, A. Nazir, and M. Wang</span>
+          </li>
+          <li>
+            <span class="entry-title">An Age-Structured COVID-19 Mathematical Modeling, Analysis, and Forecasting with Behavioral Adaptation and Environmental Transmission Using Physics-Informed Neural Networks</span><br>
+            <span class="by">M. A. Kadir, M. N. Raihen, and A. Nazir</span>
+          </li>
+        </ol>
+
+        <h3 class="group">Invited talks and presentations</h3>
+        <ul class="plain dated">
+          <li>
+            <span class="when">Fall 2026</span>
+            <span><span class="entry-title">Subgrid-Scale Parameterization in Burgers' Equation Using Structure-Preserving Neural Networks and Entropy Variables</span><br>
+              <span class="where">Seminar talk, Department of Mathematics, University of Houston</span></span>
+          </li>
+          <li>
+            <span class="when">Fall 2026</span>
+            <span><span class="entry-title">NBM-OL: Neural Basis Method Operator Learning for Transient Flow in Gas Pipeline Networks</span><br>
+              <span class="where">9th SIAM Texas–Louisiana Sectional Meeting, Southern Methodist University, Dallas, TX</span></span>
+          </li>
+          <li>
+            <span class="when">Fall 2025</span>
+            <span><span class="entry-title">Machine Learning for Subgrid Flux Parameterization in the Burgers' Equation</span><br>
+              <span class="where">8th SIAM Texas–Louisiana Sectional Meeting, University of Texas at Austin</span></span>
+          </li>
+          <li>
+            <span class="when">Fall 2025</span>
+            <span><span class="entry-title">Machine Learning for Subgrid Flux Parameterization in the Burgers' Equation</span><br>
+              <span class="where">Graduate student paper presentation, University of Houston</span></span>
+          </li>
+        </ul>
+      </section>
+
+      <section id="teaching">
+        <h2>Teaching</h2>
+
+        <h3 class="group">Instructor of record</h3>
+        <ul class="courses">
+          <li>Instructor of Record: Math 2131 – Linear Algebra with MATLAB, Fall 2026 (<a href="explainers/linear-algebra/">interactive chapters</a>)</li>
+        </ul>
+
+        <h3 class="group">Teaching assistant at UH</h3>
+        <ul class="courses">
+          <li>Teaching Assistant: Computational Statistics (graduate), Fall 2026</li>
+          <li>Tutor/Grader: Math 4322 – Introduction to Data Science and Machine Learning, Fall 2025</li>
+          <li>Tutor/Grader: Math 4322 – Introduction to Data Science and Machine Learning, Fall 2024</li>
+          <li>Tutor/Grader: Math 4322 – Introduction to Data Science and Machine Learning, Spring 2024</li>
+          <li>Tutor/Grader: Math 4322 – Introduction to Data Science and Machine Learning, Fall 2023</li>
+          <li>Recitation: Math 2415 – Advanced Calculus-III, Spring 2023</li>
+          <li>Recitation: Math 2413 – Calculus-I, Fall 2022</li>
+          <li>Grader: Mathematics Training and Talent Search Programme, May–July 2022</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>© 2026 Aijaz Nazir</footer>
+  </div>
 </body>
 </html>
